@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:trin:f3-05:plano-sombra-sintetico",
+  "title": "Plano Sombra Sintético F3-05",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "contexto_id",
+    "origem",
+    "direcao",
+    "modo",
+    "execucao_permitida",
+    "ordem_enviada",
+    "status",
+    "motivo",
+    "plano"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "F3-05-PLANO-1.0"
+    },
+    "contexto_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "origem": {
+      "const": "ORIGEM_SINTETICA_VERSIONADA"
+    },
+    "direcao": {
+      "oneOf": [
+        {
+          "enum": [
+            "COMPRA",
+            "VENDA"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "modo": {
+      "const": "SOMBRA"
+    },
+    "execucao_permitida": {
+      "const": false
+    },
+    "ordem_enviada": {
+      "const": false
+    },
+    "status": {
+      "enum": [
+        "BLOQUEADO",
+        "PLANO_SOMBRA_SINTETICO"
+      ]
+    },
+    "motivo": {
+      "oneOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "plano": {
+      "oneOf": [
+        {
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "additionalProperties": false
+}

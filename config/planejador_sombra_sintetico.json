@@ -1,0 +1,11 @@
+{
+  "schema_version": "F3-05-CONFIG-1.0",
+  "modo": "SOMBRA",
+  "execucao_permitida": false,
+  "origem_permitida": "ORIGEM_SINTETICA_VERSIONADA",
+  "direcoes_validas": [
+    "COMPRA",
+    "VENDA",
+    null
+  ]
+}
